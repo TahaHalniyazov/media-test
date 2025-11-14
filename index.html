@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+
+    <script src="js/script.js" defer></script>
+    <title>GLASS GO</title>
+    </head>
+    <body>
+        <header class="header">
+    <div class="header__inner">
+        <a href="/" class="header__logo">
+        <img src="img/logo.svg" alt="GlassGo">
+        </a>
+        <button class="header__burger" type="button" aria-label="Открыть меню">
+    <span></span>
+    <span></span>
+    <span></span>
+    </button>
+
+
+    <nav class="header__nav">
+      <ul class="header__nav-list">
+        <li class="header__nav-item"><a href="#" class="header__nav-link">Компания</a></li>
+        <li class="header__nav-item"><a href="#" class="header__nav-link">Продукты</a></li>
+        <li class="header__nav-item"><a href="#" class="header__nav-link">Карьера</a></li>
+        <li class="header__nav-item"><a href="#" class="header__nav-link">Медиа</a></li>
+        <li class="header__nav-item"><a href="#" class="header__nav-link">Контакты</a></li>
+      </ul>
+    </nav>
+
+
+    <form class="header-search" action="#" method="get">
+      <input
+        type="text"
+        name="q"
+        class="header-search__input"
+        placeholder="Поиск"
+      >
+    <button class="header-search__button" type="submit" aria-label="Найти">
+        <img src="img/zoom-in.svg" class="header-search__icon" alt="">
+    </button>
+    </form>
+
+    <div class="header-socials">
+      <a href="#" class="header-socials__item" aria-label="Telegram">
+
+        <img src="img/tg.svg" alt="">
+      </a>
+      <a href="#" class="header-socials__item" aria-label="yandex">
+        <img src="img/yandex.svg" alt="">
+      </a>
+      <a href="#" class="header-socials__item" aria-label="VK">
+        <img src="img/vk.svg" alt="">
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item">
+            <a href="/" class="breadcrumbs__link breadcrumbs__link--active">Главная</a>
+        </li>
+        <li class="breadcrumbs__item">
+            <span class="breadcrumbs__separator">›</span>
+            <span class="breadcrumbs__current">Блог и новости</span>
+        </li>
+        </ol>
+    </nav>
+
+    <section class="media-section media-section--blog">
+    <div class="media-section__head">
+        <h2 class="media-section__title">БЛОГ</h2>
+
+        <a href="#" class="media-section__more">
+        Смотреть все
+        <span class="media-section__more-icon">›</span>
+        </a>
+    </div>
+
+    <div class="media-section__grid">
+
+        <article class="post-card">
+        <img src="img/section_img.png" alt="" class="post-card__image">
+        <div class="post-card__meta">
+            <span class="post-card__date">27.02.24</span>
+            <span ><a class="post-card__source" href="dzen.ru">dzen.ru</a></span>
+        </div>
+        <h3 class="post-card__title">
+            ЖИЗНЬ В МИРЕ ТИШИНЫ: ПРОБЛЕМЫ И ВЫЗОВЫ СЛАБОСЛЫШАЩИХ ЛЮДЕЙ
+        </h3>
+        <p class="post-card__text">
+            Рассмотрим более подробно, с какими именно проблемами они сталкиваются и как общество может помочь в их преодолении.
+        </p>
+        </article>
+
+
+        <article class="post-card">
+        <img src="img/section_img.png" alt="" class="post-card__image">
+        <div class="post-card__meta">
+            <span class="post-card__date">27.02.24</span>
+            <span ><a class="post-card__source" href="dzen.ru">dzen.ru</a></span>
+        </div>
+        
+        <h3 class="post-card__title">
+            ЖИЗНЬ В МИРЕ ТИШИНЫ: ПРОБЛЕМЫ И ВЫЗОВЫ СЛАБОСЛЫШАЩИХ ЛЮДЕЙ
+        </h3>
+        <p class="post-card__text">
+            Рассмотрим более подробно, с какими именно проблемами они сталкиваются и как общество может помочь в их преодолении.
+        </p>
+        </article>
+
+
+        <article class="post-card post-card--featured">
+        <div class="post-card__featured-top">
+            <a href="#" class="post-card__source post-card__source--light">dzen.ru</a>
+        </div>
+        <h3 class="post-card__title post-card__title--featured">
+            ЖИЗНЬ В МИРЕ ТИШИНЫ: ПРОБЛЕМЫ И ВЫЗОВЫ СЛАБОСЛЫШАЩИХ ЛЮДЕЙ
+        </h3>
+        <div class="post-card__featured-bottom">
+            <span class="post-card__date post-card__date--light">
+            27 февраля 2024
+            </span>
+        </div>
+        </article>
+    </div>
+    </section>
+
+    <section class="media-section media-section--news">
+    <div class="media-section__head">
+        <h2 class="media-section__title">НОВОСТИ</h2>
+
+        <a href="#" class="media-section__more">
+        Смотреть все
+        <span class="media-section__more-icon">›</span>
+        </a>
+    </div>
+
+    <div class="media-section__grid">
+
+        <article class="post-card post-card--featured">
+        <div class="post-card__featured-top">
+            <a href="#" class="post-card__source post-card__source--light">kuban24.ru</a>
+        </div>
+        <h3 class="post-card__title post-card__title--featured">
+            НОВЫЙ ПРОДУКТ НА РЫНКЕ ДЕВАЙСОВ ДЛЯ СЛАБОСЛЫШАЩИХ
+        </h3>
+        <div class="post-card__featured-bottom">
+            <span class="post-card__date post-card__date--light">
+            27 февраля 2024
+            </span>
+        </div>
+        </article>
+
+
+        <article class="post-card">
+        <img src="img/section_img.png" alt="" class="post-card__image">
+        <div class="post-card__meta">
+            <span class="post-card__date">27.02.24</span>
+            <span ><a class="post-card__source" href="dzen.ru">dzen.ru</a></span>
+        </div>
+        <h3 class="post-card__title">
+            ЖИЗНЬ В МИРЕ ТИШИНЫ: ПРОБЛЕМЫ И ВЫЗОВЫ СЛАБОСЛЫШАЩИХ ЛЮДЕЙ
+        </h3>
+        <p class="post-card__text">
+            Рассмотрим более подробно, с какими именно проблемами они сталкиваются и как общество может помочь в их преодолении.
+        </p>
+        </article>
+
+
+        <article class="post-card">
+        <img src="img/section_img.png" alt="" class="post-card__image">
+        <div class="post-card__meta">
+            <span class="post-card__date">27.02.24</span>
+            <span ><a class="post-card__source" href="dzen.ru">dzen.ru</a></span>
+        </div>
+        <h3 class="post-card__title">
+            ЖИЗНЬ В МИРЕ ТИШИНЫ: ПРОБЛЕМЫ И ВЫЗОВЫ СЛАБОСЛЫШАЩИХ ЛЮДЕЙ
+        </h3>
+        <p class="post-card__text">
+            Рассмотрим более подробно, с какими именно проблемами они сталкиваются и как общество может помочь в их преодолении.
+        </p>
+        </article>
+    </div>
+    </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+
+    <div class="footer__logo">
+      <img src="img/footer-logo.svg" alt="GlassGo">
+    </div>
+
+
+    <div class="footer__columns">
+      <div class="footer-column" data-accordion>
+        <button class="footer-column__title" type="button" data-accordion-toggle>
+          Компания
+        </button>
+        <div class="footer-column__body" data-accordion-body>
+          <a href="#" class="footer-column__link">О компании</a>
+          <a href="#" class="footer-column__link">Цели и стратегия</a>
+          <a href="#" class="footer-column__link">Видение и ценности</a>
+          <a href="#" class="footer-column__link">Команда</a>
+        </div>
+      </div>
+
+      <div class="footer-column" data-accordion>
+        <button class="footer-column__title" type="button" data-accordion-toggle>
+          Продукты
+        </button>
+        <div class="footer-column__body" data-accordion-body>
+          <a href="#" class="footer-column__link">Все продукты</a>
+          <a href="#" class="footer-column__link">Продукты для слабослышащих</a>
+          <a href="#" class="footer-column__link">Очки для туризма</a>
+          <a href="#" class="footer-column__link">Как помогают наши продукты</a>
+        </div>
+      </div>
+
+      <div class="footer-column" data-accordion>
+        <button class="footer-column__title" type="button" data-accordion-toggle>
+          Карьера
+        </button>
+        <div class="footer-column__body" data-accordion-body>
+          <a href="#" class="footer-column__link">Работа с нами</a>
+          <a href="#" class="footer-column__link">Вакансии</a>
+        </div>
+      </div>
+
+      <div class="footer-column" data-accordion>
+        <button class="footer-column__title" type="button" data-accordion-toggle>
+          Медиа
+        </button>
+        <div class="footer-column__body" data-accordion-body>
+          <a href="#" class="footer-column__link">Новости</a>
+          <a href="#" class="footer-column__link">Блог</a>
+          <a href="#" class="footer-column__link">Медиа</a>
+        </div>
+      </div>
+
+      <div class="footer-column" data-accordion>
+        <button class="footer-column__title" type="button" data-accordion-toggle>
+          Контакты
+        </button>
+        <div class="footer-column__body" data-accordion-body>
+          <a href="#" class="footer-column__link">Наши контакты</a>
+          <a href="#" class="footer-column__link">Партнёрские магазины</a>
+          <a href="#" class="footer-column__link footer-column__link--underline">
+            Стать партнёром
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="footer__side">
+      <div class="footer__socials">
+        <a href="#" class="footer__social-icon" aria-label="Telegram">
+          <img src="img/footer-tg.svg" alt="">
+        </a>
+        <a href="#" class="footer__social-icon" aria-label="yandex">
+          <img src="img/footer-yandex.svg" alt="">
+        </a>
+        <a href="#" class="footer__social-icon" aria-label="VK">
+          <img src="img/footer-vk.svg" alt="">
+        </a>
+      </div>
+
+      <div class="footer__contact-row">
+        <img src="img/mail.svg" alt="" class="footer__contact-icon">
+        <a href="mailto:glassgopr@mail.ru" class="footer__contact-link">
+          glassgopr@mail.ru
+        </a>
+      </div>
+
+      <div class="footer__contact-row">
+        <img src="img/phone.svg" alt="" class="footer__contact-icon">
+        <a href="tel:+79888888888" class="footer__contact-link">
+          +7 (988) 88-88-888
+        </a>
+      </div>
+
+      <a href="#" class="footer__support-link">
+        Поддержать развитие проекта
+      </a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="footer__bottom-inner">
+      <span class="footer__copy">© 2024 GlassGo</span>
+
+      <div class="footer__bottom-links">
+        <a href="#" class="footer__bottom-link">Политика конфиденциальности</a>
+        <a href="#" class="footer__bottom-link">Пользовательское соглашение</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    
+</body>
+</html>
